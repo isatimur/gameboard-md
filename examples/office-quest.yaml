@@ -1,0 +1,112 @@
+# A fictional team-building game for a small office.
+title: The Great Office Quest
+subtitle: A team-building walk around the floor, one space at a time
+lang: en
+theme: minimal
+paper: a4
+sheets: 2x2
+shape: loop
+players: 3 to 6
+time: 30 minutes
+age: Adults
+dice: 1
+goal: Be first back to the Finish, and learn something new about a colleague on the way.
+tokens: [Red, Black, Blue, Yellow, Green, Violet]
+spaces:
+  - label: Start
+  - label: Icebreaker
+    action: Share one thing you did last weekend.
+  - label: Coffee run
+    action: Name your usual order.
+    colour: yellow
+  - label: Wild card
+    kind: chance
+  - label: Desk tour
+    action: Show one object on your desk.
+  - label: Skill swap
+    action: Teach the group a two-minute trick.
+    colour: teal
+  - label: Slow lift
+    action: Wait for the lift. Miss a turn.
+    colour: grey
+  - label: Team pick
+    action: Choose a player to swap places with.
+    colour: blue
+  - label: Wild card
+    kind: chance
+  - label: Good news
+    action: Share one small win from this week.
+    colour: green
+  - label: Printer jam
+    action: Clear the jam. Miss a turn.
+    colour: red
+  - label: Lunch menu
+    action: Recommend a lunch spot nearby.
+    colour: yellow
+  - label: Open window
+    action: Take a breath. Roll again.
+    colour: teal
+  - label: Wild card
+    kind: chance
+  - label: Meeting room
+    action: Say one idea for a better meeting.
+    colour: blue
+  - label: Thank you
+    action: Thank a colleague by name.
+    colour: green
+  - label: Long call
+    action: Stay put. Say what you would change.
+    colour: grey
+  - label: Wild card
+    kind: chance
+  - label: Quiet corner
+    action: Name your favourite place to think.
+    colour: teal
+  - label: Fast lane
+    action: A short cut through the kitchen.
+    colour: orange
+  - label: Final pitch
+    action: Pitch the group a team name in ten seconds.
+    colour: purple
+  - label: Reply all
+    action: Oops. Slide back.
+    colour: red
+  - label: Last stretch
+    action: Cheer for the next player.
+    colour: blue
+  - label: Finish
+shortcuts:
+  - from: 5
+    to: 12
+    label: Stairs
+  - from: 19
+    to: 21
+    label: Kitchen
+hazards:
+  - from: 7
+    to: 3
+    label: Slow lift
+  - from: 22
+    to: 16
+    label: Reply all
+rules:
+  - Keep every answer short. Two sentences are enough.
+  - Skipping is fine. Say "pass" and move on without any penalty.
+  - The player who lands on a space asks the question to the next player if they wish.
+cards:
+  - title: Wild card
+    text: Swap places with any player. They choose where you go.
+  - title: Team boost
+    text: Everyone moves forward 1 space. Say thank you to the group.
+  - title: Coffee break
+    text: Make a hot drink for the player on your right, or move back 1 space.
+  - title: Quick chat
+    text: Ask the player on your left one question about their week. Roll again.
+  - title: Fresh air
+    text: Take a short walk to a window and back. Move forward 2 spaces.
+  - title: Lost badge
+    text: Miss your next turn while you look for it.
+  - title: Great idea
+    text: Share a small idea for the team. Move forward 1 space.
+  - title: Open diary
+    text: Say what you hope to learn this month.

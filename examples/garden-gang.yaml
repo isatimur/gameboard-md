@@ -1,0 +1,123 @@
+# A fictional garden adventure for young children.
+title: The Garden Gang
+subtitle: Help the little snail get home before dark
+lang: en
+theme: jungle
+paper: a4
+sheets: 3x2
+shape: winding
+players: 2 to 4
+time: 15 minutes
+age: 4 and up
+dice: 1
+goal: Walk your snail from the back door to the compost heap. Be the first one home.
+tokens: [Snail, Ladybird, Beetle, Worm]
+spaces:
+  - label: Back door
+  - label: Sunflowers
+    colour: yellow
+  - label: Bean poles
+    action: Say a colour you can see.
+    colour: green
+  - label: Chance
+    kind: chance
+  - label: Watering can
+    colour: blue
+  - label: Pond
+    action: Splash! Miss a turn.
+    colour: teal
+  - label: Strawberries
+    action: Eat one. Roll again.
+    colour: red
+  - label: Flower bed
+    colour: pink
+  - label: Chance
+    kind: chance
+  - label: Garden gnome
+    action: Say hello in a silly voice.
+    colour: purple
+  - label: Wheelbarrow
+    colour: orange
+  - label: Wormery
+    action: Wiggle like a worm!
+    colour: pink
+  - label: Greenhouse
+    colour: teal
+  - label: Tomatoes
+    colour: red
+  - label: Chance
+    kind: chance
+  - label: Bird bath
+    action: Flap your arms. Move on.
+    colour: blue
+  - label: Shed
+    colour: grey
+  - label: Muddy patch
+    action: Squelch! Slide back.
+    colour: orange
+  - label: Bee hotel
+    action: Buzz three times.
+    colour: yellow
+  - label: Pumpkins
+    colour: orange
+  - label: Chance
+    kind: chance
+  - label: Herb pots
+    colour: green
+  - label: Apple tree
+    action: Pick an apple. Roll again.
+    colour: red
+  - label: Hedgehog home
+    action: Tiptoe. Be very quiet.
+    colour: purple
+  - label: Rain barrel
+    colour: blue
+  - label: Compost sign
+    colour: green
+  - label: Stepping stones
+    action: Hop to the end.
+    colour: grey
+  - label: Almost there
+    colour: yellow
+  - label: Compost heap
+shortcuts:
+  - from: 3
+    to: 11
+    label: Bean ladder
+  - from: 15
+    to: 24
+    label: Bird ride
+  - from: 21
+    to: 28
+    label: Tunnel
+hazards:
+  - from: 6
+    to: 2
+    label: Pond splash
+  - from: 18
+    to: 12
+    label: Mud slide
+  - from: 26
+    to: 19
+    label: Rain
+rules:
+  - Take turns to roll the die. Move your token that many spaces.
+  - On a chance space, a grown-up reads the card out loud.
+  - Cheer for every player. Everyone gets home in the end.
+cards:
+  - title: Butterfly
+    text: A butterfly gives you a lift. Move forward 2 spaces.
+  - title: Sunny day
+    text: What a lovely day. Roll again.
+  - title: Sleepy snail
+    text: Time for a nap. Miss one turn.
+  - title: Friendly bee
+    text: Buzz like a bee. Move forward 1 space.
+  - title: Gust of wind
+    text: Whoosh! Everyone moves forward 1 space.
+  - title: Puddle jump
+    text: Jump on the spot three times. Then move forward 2 spaces.
+  - title: Pick a flower
+    text: Name your favourite flower. Move forward 1 space.
+  - title: Wiggle time
+    text: Wiggle your whole body. Swap places with the player behind you.

@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "gameboard-md",
+  "displayName": "Gameboard MD",
+  "version": "0.1.0",
+  "description": "Design a printable board game from a list of spaces and rules. One HTML file, print-ready, with themes. Install: /plugin marketplace add isatimur/gameboard-md.",
+  "author": {
+    "name": "Timur Isachenko",
+    "url": "https://github.com/isatimur"
+  },
+  "homepage": "https://isatimur.github.io/gameboard-md/",
+  "repository": "https://github.com/isatimur/gameboard-md",
+  "license": "MIT",
+  "keywords": ["board-game", "printable", "game-design", "agent-skill", "claude-code", "claude-skill"]
+}

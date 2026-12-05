@@ -1,0 +1,121 @@
+# Un juego ficticio para aprender vocabulario de español.
+title: El mercado de las palabras
+subtitle: Un paseo por el mercado para aprender vocabulario
+lang: es
+theme: parlour
+paper: a4
+sheets: 2x2
+shape: loop
+players: 2 a 4
+time: 25 minutos
+age: A partir de 8 años
+dice: 1
+exactFinish: true
+goal: Recorre el mercado desde la Salida hasta la Meta. Di cada palabra en voz alta antes de avanzar.
+tokens: [Rojo, Verde, Azul, Dorado]
+spaces:
+  - label: Salida
+  - label: Las frutas
+    action: Di tres frutas en español.
+    colour: red
+  - label: El pan
+    action: Pide una barra de pan, con educación.
+    colour: orange
+  - label: Suerte
+    kind: chance
+  - label: Las verduras
+    action: Di tres verduras en español.
+    colour: green
+  - label: Los números
+    action: Cuenta de uno a diez.
+    colour: blue
+  - label: La cesta
+    action: Llena la cesta. Tira otra vez.
+    colour: yellow
+  - label: Los colores
+    action: Di cinco colores.
+    colour: purple
+  - label: Suerte
+    kind: chance
+  - label: Los quesos
+    action: Pide un queso. ¿Cuánto cuesta?
+    colour: yellow
+  - label: Charco
+    action: ¡Cuidado! Resbalas hacia atrás.
+    colour: grey
+  - label: Las flores
+    action: Di el nombre de una flor.
+    colour: pink
+  - label: El pescado
+    action: Di dos animales del mar.
+    colour: teal
+  - label: Suerte
+    kind: chance
+  - label: Los saludos
+    action: Saluda a otro jugador.
+    colour: orange
+  - label: La balanza
+    action: Pesa un kilo. Dilo en español.
+    colour: blue
+  - label: Atajo
+    action: Un vecino te lleva por la calle corta.
+    colour: green
+  - label: Las bebidas
+    action: Pide una bebida fría.
+    colour: teal
+  - label: Suerte
+    kind: chance
+  - label: Los días
+    action: Di los días de la semana.
+    colour: purple
+  - label: El camión
+    action: Un camión te lleva más lejos.
+    colour: orange
+  - label: Los dulces
+    action: Pide un dulce. Di «por favor».
+    colour: pink
+  - label: Tropiezo
+    action: Se cae la cesta. Vuelve atrás.
+    colour: red
+  - label: Despedida
+    action: Di adiós con tres frases.
+    colour: blue
+  - label: Meta
+shortcuts:
+  - from: 4
+    to: 12
+    label: Callejón
+  - from: 17
+    to: 22
+    label: Atajo
+  - from: 21
+    to: 24
+    label: Camión
+hazards:
+  - from: 11
+    to: 6
+    label: Charco
+  - from: 23
+    to: 18
+    label: Tropiezo
+rules:
+  - Si no sabes una palabra, tus compañeros pueden ayudarte. Luego repítela tú.
+  - Las respuestas con acento o sin él valen igual. Lo importante es hablar.
+  - Si caes en una casilla ocupada, di una frase con la palabra de esa casilla.
+cards:
+  - title: Buen día
+    text: Haz un cumplido en español a otro jugador. Avanza una casilla.
+  - title: Oferta
+    text: ¡Hay una oferta! Tira otra vez.
+  - title: Mala suerte
+    text: Pierdes un turno mientras buscas tu cartera.
+  - title: Palabra nueva
+    text: Di una palabra que aprendiste hoy. Avanza dos casillas.
+  - title: Un favor
+    text: Pide ayuda con una frase educada. Cambia de sitio con el jugador de delante.
+  - title: Mercado lleno
+    text: Hay mucha gente. Retrocede una casilla.
+  - title: Buen precio
+    text: Di un precio en euros, en español. Avanza una casilla.
+  - title: Canción
+    text: Canta una palabra del mercado. Avanza dos casillas.

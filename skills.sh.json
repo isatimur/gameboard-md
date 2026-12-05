@@ -1,0 +1,10 @@
+{
+  "$schema": "https://skills.sh/schemas/skills.sh.schema.json",
+  "groupings": [
+    {
+      "title": "Gameboard MD",
+      "description": "Design a printable board game from a list of spaces and rules.",
+      "skills": ["gameboard-md"]
+    }
+  ]
+}

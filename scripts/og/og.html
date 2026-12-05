@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Gameboard MD social preview</title>
+<style>
+  * { box-sizing: border-box; margin: 0; }
+  html, body { width: 1280px; height: 640px; overflow: hidden; }
+  body { background: #0d2b26; background-image: radial-gradient(circle at 15% 0%, #1a5247 0, transparent 50%); color: #f4f1e6; font-family: "Trebuchet MS", "Avenir Next", system-ui, sans-serif; position: relative; }
+  .copy { position: absolute; left: 70px; top: 0; bottom: 0; width: 560px; display: flex; flex-direction: column; justify-content: center; gap: 24px; }
+  .tag { align-self: flex-start; background: #ffc72c; color: #0d2b26; font: 800 20px/1 system-ui, sans-serif; letter-spacing: .12em; text-transform: uppercase; padding: 10px 14px; border-radius: 999px; }
+  h1 { font-family: "Arial Rounded MT Bold", "Trebuchet MS", system-ui, sans-serif; font-weight: 900; font-size: 92px; line-height: .95; letter-spacing: -.03em; color: #fff; }
+  p { font-size: 31px; line-height: 1.3; color: #cfe4db; max-width: 520px; }
+  .img { position: absolute; border: 4px solid #0a1f1b; border-radius: 14px; background: #fff; box-shadow: 0 8px 0 #0a1f1b, 0 30px 50px rgba(0,0,0,.45); overflow: hidden; }
+  .board { width: 560px; right: 70px; top: 86px; transform: rotate(-2deg); }
+  .rules { width: 200px; right: 12px; top: 330px; transform: rotate(6deg); }
+  .cards { width: 170px; right: 440px; top: 410px; transform: rotate(-7deg); }
+  .img img { display: block; width: 100%; }
+  .bar { position: absolute; left: 0; right: 0; bottom: 0; height: 14px; background: repeating-linear-gradient(90deg, #ff5a4e 0 80px, #ffc72c 80px 160px, #63ccff 160px 240px); }
+</style>
+</head>
+<body>
+  <div class="copy">
+    <div class="tag">agent skill · gameboard-md</div>
+    <h1>Gameboard MD</h1>
+    <p>Design a printable board game from a list of spaces and rules.</p>
+  </div>
+  <div class="img board"><img src="../../site/shots/board-jungle.jpg" alt=""></div>
+  <div class="img cards"><img src="../../site/shots/sheet-cards.jpg" alt=""></div>
+  <div class="img rules"><img src="../../site/shots/sheet-rules.jpg" alt=""></div>
+  <div class="bar"></div>
+</body>
+</html>

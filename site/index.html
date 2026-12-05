@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gameboard MD · Design a printable board game from a list of spaces and rules.</title>
+<meta name="description" content="Design a printable board game from a list of spaces and rules. An open-source agent skill and zero-dependency Node CLI: a big board tiled over A4 or Letter sheets, a rules sheet, tokens and chance cards.">
+<link rel="canonical" href="https://isatimur.github.io/gameboard-md/">
+<meta name="theme-color" content="#0d2b26">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Gameboard MD">
+<meta property="og:description" content="Design a printable board game from a list of spaces and rules.">
+<meta property="og:url" content="https://isatimur.github.io/gameboard-md/">
+<meta property="og:image" content="https://isatimur.github.io/gameboard-md/og.png">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="640">
+<meta property="og:image:alt" content="Gameboard MD: a printed garden board game with its rules sheet and chance cards.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&amp;family=Figtree:wght@400;600;700;800&amp;display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top">
+  <div class="wrap top-row">
+    <a class="wordmark" href="./" aria-label="gameboard-md home">gameboard-md</a>
+    <nav aria-label="Sections">
+      <ul class="nav">
+        <li><a href="#how">How it works</a></li>
+        <li><a href="#themes">Themes</a></li>
+        <li><a href="#examples">Examples</a></li>
+        <li><a href="#install">Install</a></li>
+        <li><a href="https://github.com/isatimur/gameboard-md">GitHub</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow">Open-source agent skill</p>
+        <h1>Design a printable board game from a list of spaces and rules.</h1>
+        <p class="lede">Write your spaces, shortcuts and rules in a short file. Gameboard MD lays out the path, tiles a big board over A4 or Letter sheets, and adds the rules, tokens and chance cards. You print, trim and play.</p>
+        <div class="cta">
+          <a class="btn" href="#install">Install the skill</a>
+          <a class="btn btn-quiet" href="https://github.com/isatimur/gameboard-md">Read the source</a>
+        </div>
+        <p class="one-liner"><code>npx github:isatimur/gameboard-md render game.yaml</code></p>
+      </div>
+      <div class="hero-art">
+        <a class="board" href="examples/garden-gang.html"><img src="shots/board-jungle.jpg" width="1256" height="1243" alt="The Garden Gang: a finished jungle-theme board game with a winding sandy path of 29 coloured circles, two shortcuts and three hazards"></a>
+        <img class="page page-cards" src="shots/sheet-cards.jpg" width="794" height="1123" alt="A printed page of nine chance cards in the jungle theme">
+        <img class="page page-rules" src="shots/sheet-rules.jpg" width="794" height="1123" alt="The rules sheet for the garden game, with goal, set up, turn steps and the list of special spaces">
+      </div>
+    </div>
+  </section>
+
+  <section id="how" class="block" aria-labelledby="how-title">
+    <div class="wrap">
+      <div class="panel">
+        <h2 id="how-title">How it works</h2>
+        <p class="section-lede">Three steps. Ask your agent, or run the commands yourself.</p>
+        <ol class="steps">
+          <li>
+            <h3>List the spaces</h3>
+            <p>Pick a shape: loop, winding path, spiral or grid. Name the spaces. Add shortcuts, hazards and rules.</p>
+<pre><code><span class="k">shape:</span> winding
+<span class="k">spaces:</span>
+  - Back door
+  - {label: Pond, action: Miss a turn}
+  - Compost heap
+<span class="k">shortcuts:</span>
+  - {from: 3, to: 11}</code></pre>
+          </li>
+          <li>
+            <h3>Check the links</h3>
+            <p>Validate checks that every shortcut and hazard points at a real space and goes the right way.</p>
+<pre><code>npx github:isatimur/gameboard-md validate game.yaml
+<span class="c">ok: game.yaml is valid (29 spaces, winding; prints on 10 pages)</span></code></pre>
+          </li>
+          <li>
+            <h3>Print and play</h3>
+            <p>One HTML file holds every page. The path never overlaps itself. Sheets carry cut marks and overlap strips.</p>
+<pre><code>npx github:isatimur/gameboard-md render game.yaml --theme jungle</code></pre>
+          </li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <section id="pieces" class="block" aria-labelledby="pieces-title">
+    <div class="wrap">
+      <h2 id="pieces-title">Everything you print</h2>
+      <p class="section-lede">Real pages from the engine, made from one short file.</p>
+      <div class="pieces">
+        <figure class="piece">
+          <a href="examples/garden-gang.html"><img src="shots/sheet-tile.jpg" width="794" height="1124" loading="lazy" alt="One board sheet with crop marks, register crosses and a hatched overlap strip that says to put sheet C1 over it"></a>
+          <figcaption><b>Board sheets</b> Alignment crosses, crop marks and overlap strips. Or one A3 or A2 sheet.</figcaption>
+        </figure>
+        <figure class="piece">
+          <a href="examples/garden-gang.html"><img src="shots/sheet-rules.jpg" width="794" height="1123" loading="lazy" alt="The rules sheet: goal, set up, turn, special spaces, shortcuts, hazards and a diagram of how the sheets fit"></a>
+          <figcaption><b>Rules sheet</b> Built from your file, with a diagram of how the sheets fit.</figcaption>
+        </figure>
+        <figure class="piece">
+          <a href="examples/garden-gang.html"><img src="shots/sheet-tokens.jpg" width="794" height="1124" loading="lazy" alt="A page of cut-out round tokens with different shapes, and a fold-up paper die"></a>
+          <figcaption><b>Tokens and a die</b> Round tokens to cut out, and a paper die to fold.</figcaption>
+        </figure>
+        <figure class="piece">
+          <a href="examples/garden-gang.html"><img src="shots/sheet-cards.jpg" width="794" height="1123" loading="lazy" alt="Nine chance cards on one page, each with a title and a short instruction"></a>
+          <figcaption><b>Chance cards</b> An optional deck, with a page of card backs.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="themes" class="block" aria-labelledby="themes-title">
+    <div class="wrap">
+      <h2 id="themes-title">Five themes</h2>
+      <p class="section-lede">Each theme has its own type, colours and board ornaments. Every image is a real board from the engine.</p>
+      <div class="themes">
+        <figure>
+          <a href="examples/mercado-de-palabras.html"><img src="shots/board-parlour.jpg" width="1256" height="858" loading="lazy" alt="Parlour theme: parchment, an oxblood and gold frame, and a loop of 25 spaces in Spanish"></a>
+          <figcaption><b>parlour</b> Aged parchment, an oxblood and gold frame, Playfair capitals.</figcaption>
+        </figure>
+        <figure>
+          <a href="examples/orbit-rush.html"><img src="shots/board-neon.jpg" width="1256" height="858" loading="lazy" alt="Neon theme: a night sky with stars, glowing cyan and magenta lines and a spiral of 27 bright spaces"></a>
+          <figcaption><b>neon</b> A navy night sky and light lines. Orbitron headings.</figcaption>
+        </figure>
+        <figure>
+          <a href="examples/sum-sprint.html"><img src="shots/board-classroom.jpg" width="1256" height="858" loading="lazy" alt="Classroom theme: graph paper with a red margin line and a grid of highlighter-coloured revision spaces"></a>
+          <figcaption><b>classroom</b> Graph paper, a margin line and handwriting type.</figcaption>
+        </figure>
+        <figure>
+          <a href="examples/office-quest.html"><img src="shots/board-minimal.jpg" width="1256" height="858" loading="lazy" alt="Minimal theme: cool white, a dot grid, hairline rules and a loop of 24 spaces with one vermilion accent"></a>
+          <figcaption><b>minimal</b> Cool white, hairline rules and one vermilion accent.</figcaption>
+        </figure>
+        <figure>
+          <a href="examples/garden-gang.html"><img src="shots/board-jungle.jpg" width="1256" height="1243" loading="lazy" alt="Jungle theme: leaf green, a wooden title sign and a winding sandy path of round coloured spaces"></a>
+          <figcaption><b>jungle</b> Leaf green, a wooden sign and chunky round spaces.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="examples" class="block" aria-labelledby="examples-title">
+    <div class="wrap">
+      <div class="panel">
+        <h2 id="examples-title">Five example games</h2>
+        <p class="section-lede">All fictional. Open one to see every page, then copy its file as a start.</p>
+        <ul class="examples">
+          <li><a href="examples/sum-sprint.html"><b>Sum Sprint</b><span>A times-tables revision race for a class.</span><em>grid · classroom</em></a></li>
+          <li><a href="examples/office-quest.html"><b>The Great Office Quest</b><span>A team-building walk around the floor.</span><em>loop · minimal</em></a></li>
+          <li><a href="examples/garden-gang.html"><b>The Garden Gang</b><span>A garden adventure for young children.</span><em>winding · jungle</em></a></li>
+          <li><a href="examples/orbit-rush.html"><b>Orbit Rush</b><span>A space trivia race to the Moon.</span><em>spiral · neon</em></a></li>
+          <li><a href="examples/mercado-de-palabras.html"><b>El mercado de las palabras</b><span>A Spanish vocabulary game, in Spanish.</span><em>loop · parlour</em></a></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="install" class="block" aria-labelledby="install-title">
+    <div class="wrap">
+      <div class="panel">
+        <h2 id="install-title">Install</h2>
+        <div class="install">
+          <div>
+            <h3>Claude Code plugin</h3>
+<pre><code>/plugin marketplace add isatimur/gameboard-md
+/plugin install gameboard-md@gameboard-md</code></pre>
+          </div>
+          <div>
+            <h3>Any agent, via skills.sh</h3>
+<pre><code>npx skills add isatimur/gameboard-md</code></pre>
+          </div>
+          <div>
+            <h3>Command line</h3>
+<pre><code>npx github:isatimur/gameboard-md render game.yaml --out game.html</code></pre>
+          </div>
+        </div>
+        <p class="note">Node 20 or newer. Nothing else to install. Playwright is optional, for PDF export.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-row">
+    <p class="wordmark">gameboard-md</p>
+    <p>Open source under the MIT licence. <a href="https://github.com/isatimur/gameboard-md">Source on GitHub</a>. All example games are original and fictional.</p>
+    <p>More agent skills: <a href="https://github.com/isatimur/presentation-md">presentation-md</a>, <a href="https://github.com/isatimur/menu-md">menu-md</a>, <a href="https://github.com/isatimur/invoice-md">invoice-md</a>, <a href="https://github.com/isatimur/certificate-md">certificate-md</a>.</p>
+  </div>
+</footer>
+</body>
+</html>

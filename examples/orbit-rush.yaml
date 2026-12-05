@@ -1,0 +1,128 @@
+# A fictional space trivia race.
+title: Orbit Rush
+subtitle: A trivia race from launch pad to the Moon
+lang: en
+theme: neon
+paper: a4
+sheets: 2x2
+shape: spiral
+players: 2 to 5
+time: 25 minutes
+age: 10 and up
+dice: 1
+exactFinish: false
+goal: Fly your rocket from the launch pad to the Moon. Answer the space questions to speed up.
+tokens: [Comet, Rocket, Satellite, Probe, Rover]
+spaces:
+  - label: Launch pad
+  - label: Countdown
+    action: Count down from ten.
+    colour: orange
+  - label: Red planet
+    action: Which planet is called the red planet? Mars.
+    colour: red
+  - label: Solar flare
+    action: A flare. Skip a turn.
+    colour: yellow
+  - label: Booster
+    action: Fire the boosters. Take the shortcut.
+    colour: teal
+  - label: Gas giant
+    action: Name the biggest planet. Jupiter.
+    colour: orange
+  - label: Chance
+    kind: chance
+  - label: Ringed world
+    action: Which planet has famous rings? Saturn.
+    colour: yellow
+  - label: Meteor shower
+    action: Dodge it. Move back with the shower.
+    colour: pink
+  - label: Morning star
+    action: Name the Sun's closest planet. Mercury.
+    colour: red
+  - label: Space station
+    action: A crew waves. Move on.
+    colour: blue
+  - label: Our home
+    action: Name the third planet from the Sun. Earth.
+    colour: green
+  - label: Chance
+    kind: chance
+  - label: Warp lane
+    action: Take the warp lane.
+    colour: purple
+  - label: Dust cloud
+    action: Slow down in the dust.
+    colour: grey
+  - label: Dwarf planet
+    action: Name a dwarf planet. Pluto.
+    colour: purple
+  - label: Telescope
+    action: Spot a star. Roll again.
+    colour: teal
+  - label: Asteroid belt
+    action: Weave through the rocks.
+    colour: orange
+  - label: Black hole
+    action: Pulled back. Follow the hazard.
+    colour: pink
+  - label: Chance
+    kind: chance
+  - label: Space walk
+    action: Float for a turn. Say what you see.
+    colour: blue
+  - label: Moon dust
+    action: Name the Earth's natural satellite. The Moon.
+    colour: yellow
+  - label: Crater rim
+    action: Check the landing spot.
+    colour: grey
+  - label: Fuel stop
+    action: Top up the tanks.
+    colour: green
+  - label: Final approach
+    action: Steady hands.
+    colour: purple
+  - label: Landing
+    action: Gently now.
+    colour: teal
+  - label: The Moon
+shortcuts:
+  - from: 5
+    to: 11
+    label: Booster
+  - from: 14
+    to: 20
+    label: Warp
+  - from: 22
+    to: 26
+    label: Dive
+hazards:
+  - from: 9
+    to: 3
+    label: Meteors
+  - from: 19
+    to: 15
+    label: Black hole
+rules:
+  - Answer the question on your space. If you are wrong, stay where you are.
+  - A player who is not on the move reads the answer from the board.
+  - You win when you reach or pass the Moon.
+cards:
+  - title: Tailwind
+    text: A solar wind pushes you along. Move forward 2 spaces.
+  - title: Crew cheer
+    text: Mission control cheers. Roll again.
+  - title: Radio silence
+    text: Miss your next turn while the radio recovers.
+  - title: Fuel leak
+    text: Move back 1 space to patch the tank.
+  - title: Lucky star
+    text: Name any star you know. Move forward 1 space.
+  - title: Gravity assist
+    text: Swing past a planet. Move forward 3 spaces.
+  - title: Space snack
+    text: Everyone shares a snack. All players roll again.
+  - title: Quick check
+    text: Check the systems. Swap places with the player behind you.

@@ -1,0 +1,49 @@
+{
+  "name": "gameboard-md",
+  "version": "0.1.0",
+  "description": "Design a printable board game from a list of spaces and rules. Agent skill and zero-dependency Node CLI.",
+  "type": "module",
+  "bin": {
+    "gameboard-md": "cli/gameboard-md.mjs"
+  },
+  "files": [
+    "cli",
+    "schema",
+    "skills",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "check": "node scripts/check-repo.mjs",
+    "print-check": "node scripts/print-check.mjs",
+    "site": "node scripts/build-site.mjs",
+    "og": "node scripts/og/render-og.mjs",
+    "shots": "node scripts/shoot-site.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "board-game",
+    "printable",
+    "game-design",
+    "print",
+    "agent-skill",
+    "claude-code",
+    "claude-skill",
+    "skills",
+    "cli"
+  ],
+  "author": "Timur Isachenko (https://github.com/isatimur)",
+  "homepage": "https://isatimur.github.io/gameboard-md/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/isatimur/gameboard-md.git"
+  },
+  "bugs": {
+    "url": "https://github.com/isatimur/gameboard-md/issues"
+  },
+  "license": "MIT"
+}

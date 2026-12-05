@@ -1,0 +1,116 @@
+# A fictional revision game for a primary-school class.
+title: Sum Sprint
+subtitle: A times-tables and fractions revision race
+lang: en
+theme: classroom
+paper: a4
+sheets: 2x2
+shape: grid
+players: 2 to 4
+time: 20 minutes
+age: 9 and up
+dice: 1
+exactFinish: true
+goal: Race your token from Start to the Finish. Answer each question out loud before you move on.
+tokens: [Pencil, Ruler, Eraser, Compass]
+spaces:
+  - label: Start
+  - label: Fives
+    action: Count up in fives to 60.
+    colour: blue
+  - label: Halves
+    action: Name something that you can share in half.
+    colour: green
+  - label: Pencil case
+    action: A steady hand. Take the shortcut.
+    colour: yellow
+  - label: Sevens
+    action: Say the 7 times table up to 7 × 7.
+    colour: blue
+  - label: Chance
+    kind: chance
+  - label: Tens
+    action: Say the 10 times table backwards from 100.
+    colour: blue
+  - label: Quarters
+    action: Draw a quarter of a circle in the air.
+    colour: green
+  - label: Doubles
+    action: Double 16 out loud.
+    colour: orange
+  - label: Fractions
+    action: Say two fractions that equal one half.
+    colour: green
+  - label: Eights
+    action: Say the 8 times table up to 8 × 8.
+    colour: blue
+  - label: Chance
+    kind: chance
+  - label: Threes
+    action: Count up in threes to 36.
+    colour: blue
+  - label: Smudge
+    action: Oops. Follow the smudge back.
+    colour: pink
+  - label: Thirds
+    action: Name something that comes in threes.
+    colour: green
+  - label: Halving
+    action: Half of 50. Say it twice, loudly.
+    colour: orange
+  - label: Nines
+    action: Say the 9 times table up to 9 × 9.
+    colour: blue
+  - label: Tidy up
+    action: Pass your token to the player on your left, then take it back.
+    colour: grey
+  - label: Chance
+    kind: chance
+  - label: Sixes
+    action: Say the 6 times table up to 6 × 6.
+    colour: blue
+  - label: Ink spill
+    action: Slip back with the ink.
+    colour: pink
+  - label: Mixed
+    action: Choose any question from the cards. Answer it.
+    colour: purple
+  - label: Last lap
+    action: Say your favourite times table.
+    colour: orange
+  - label: Finish
+shortcuts:
+  - from: 4
+    to: 11
+    label: Pencil case
+  - from: 8
+    to: 16
+    label: Quick sum
+hazards:
+  - from: 14
+    to: 6
+    label: Smudge
+  - from: 21
+    to: 13
+    label: Ink
+rules:
+  - Answer first, then move. A wrong answer means you stay where you are.
+  - Anyone may check an answer with a times-table grid or a calculator.
+  - If two tokens land on the same space, the second player says a fact about that space.
+cards:
+  - title: Quick quiz
+    text: Say the 4 times table up to 4 × 12. A clean run moves you forward 2 spaces.
+  - title: Fraction hunt
+    text: Name three things in the room that are split into equal parts. Move forward 1 space.
+  - title: Number swap
+    text: Swap places with the player in front of you.
+  - title: Brain break
+    text: Stand up, stretch, and sit down again. Everyone else moves back 1 space.
+  - title: Mental maths
+    text: What is 25 + 38? Answer in under ten seconds and move forward 2 spaces.
+  - title: Pass it on
+    text: Give this card to a player of your choice. They answer a times-table question.
+  - title: Pattern
+    text: Continue the pattern 2, 4, 8, 16 for three more numbers. Move forward 1 space.
+  - title: Well done
+    text: Your last answer was brilliant. Roll again.
