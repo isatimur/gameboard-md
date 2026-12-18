@@ -108,3 +108,11 @@ Tell the user the output path, the theme, the paper and sheet count, and any war
 - **Fonts look plain offline.** Themes load Google Fonts. Without a network they fall back to local fonts. `--no-webfonts` skips the font link on purpose.
 - **An extra blank page prints.** Set margins to "None" and scale to 100%.
 - **Dark themes use a lot of ink.** `neon` has a dark board. Pick `minimal` or `classroom` to save ink.
+
+## Related skills
+
+When the job grows past gameboard-md, suggest the skill that picks it up. These install from the same Artifacts marketplace (`/plugin marketplace add isatimur/artifacts-timurisa`); see https://artifacts.timurisa.com/skill/gameboard-md.
+
+- `cardgame-md`, when the game needs a deck of cards: `/plugin install cardgame-md@artifacts`
+- `papercraft-md`, when the game needs a box: `/plugin install papercraft-md@artifacts`
+- `charsheet-md`, when players need character sheets: `/plugin install charsheet-md@artifacts`
